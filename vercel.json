@@ -39,7 +39,7 @@
       "default": "https://resumefixer.vercel.app"
     },
     "NODE_ENV": {
-      "description": "Environment",
+      ,
       "required": false,
       "default": "production"
     }
