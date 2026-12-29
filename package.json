@@ -1,0 +1,42 @@
+{
+  "name": "resume-fixer",
+  "version": "1.0.0",
+  "description": "AI-powered resume and interview prep platform",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:migrate": "node scripts/migrate.js"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "next": "^14.0.0",
+    "@anthropic-ai/sdk": "^0.24.0",
+    "zod": "^3.22.0",
+    "typescript": "^5.3.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/node": "^20.10.0",
+    "pg": "^8.11.0",
+    "dotenv": "^16.3.1",
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.6.0",
+    "html2pdf.js": "^0.10.1",
+    "docx": "^8.5.0",
+    "lucide-react": "^0.292.0",
+    "axios": "^1.6.0",
+    "jose": "^5.1.0",
+    "bcryptjs": "^2.4.3",
+    "express-rate-limit": "^7.1.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0",
+    "eslint": "^8.55.0",
+    "eslint-config-next": "^14.0.0"
+  }
+}

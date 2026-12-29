@@ -1,0 +1,47 @@
+{
+  "name": "Resume Fixer",
+  "description": "AI-powered resume optimization and interview prep platform",
+  "public": true,
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "functions": {
+    "api/**": {
+      "runtime": "nodejs18.x",
+      "memory": 1024,
+      "timeout": 60
+    }
+  },
+  "env": {
+    "ANTHROPIC_API_KEY": {
+      "description": "API key for Anthropic Claude",
+      "required": true
+    },
+    "DATABASE_URL": {
+      "description": "PostgreSQL connection string (Supabase/Neon)",
+      "required": true
+    },
+    "RAZORPAY_KEY_ID": {
+      "description": "Razorpay public key",
+      "required": false
+    },
+    "RAZORPAY_SECRET": {
+      "description": "Razorpay secret key",
+      "required": false
+    },
+    "JWT_SECRET": {
+      "description": "Secret key for JWT tokens",
+      "required": true
+    },
+    "NEXT_PUBLIC_APP_URL": {
+      "description": "Public app URL",
+      "required": false,
+      "default": "https://resumefixer.vercel.app"
+    },
+    "NODE_ENV": {
+      "description": "Environment",
+      "required": false,
+      "default": "production"
+    }
+  }
+}
